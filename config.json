@@ -1,0 +1,10 @@
+{
+  "accounts": [
+    {
+      "user_token": "DISCORD BOT TOKEN HERE",
+      "channel_to_send_to": Replace this word with discord channel id,
+      "telegram_bot_token": "Telegram bot token",
+      "telegram_chat_id": "channel or chat id here "
+    }
+  ]
+}
